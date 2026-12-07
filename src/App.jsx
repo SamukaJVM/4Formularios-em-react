@@ -8,7 +8,7 @@ function App() {
       <div className="App">
         <h1>Formulários em React</h1>
         <h2>Forms</h2>
-        <MyForm />
+        <MyForm user={{ name: "Josias", email: "josias@hotmail.com" }} />
       </div>
     </>
   )
