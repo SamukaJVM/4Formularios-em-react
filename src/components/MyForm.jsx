@@ -15,6 +15,10 @@ const MyForm = ({ user }) => {
         e.preventDefault();
         console.log("Enviando form");
         console.log(name, email);
+        
+        /* 7 - limpar form */
+        setName("");
+        setEmail("");
     };
 
     return (
