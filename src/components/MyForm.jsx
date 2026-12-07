@@ -6,6 +6,7 @@ const MyForm = ({ user }) => {
     /* 6 - Controlled inputs */
     const [name, setName] = useState(user ? user.name : "");
     const [email, setEmail] = useState(user ? user.email : "");
+    const [bio, setBio] = useState(user ? user.bio : "");
 
     const handleName = (e) => {
         setName(e.target.value);
@@ -14,11 +15,12 @@ const MyForm = ({ user }) => {
     const handleSubmit = (e) => {
         e.preventDefault();
         console.log("Enviando form");
-        console.log(name, email);
-        
+        console.log(name, email, bio);
+
         /* 7 - limpar form */
         setName("");
         setEmail("");
+        setBio("");
     };
 
     return (
@@ -42,6 +44,16 @@ const MyForm = ({ user }) => {
                         placeholder="Digite o seu email"
                         onChange={(e) => setEmail(e.target.value)}
                         value={email} />  {/* 3 - Alteração de state inline */}
+                </label>
+                {/* 8 - textarea */}
+                <label>
+                    Bio:
+                    <textarea
+                        name="bio"
+                        placeholder="Descrição do usuário"
+                        onChange={(e) => setBio(e.target.value)}
+                        value={bio}
+                    ></textarea>
                 </label>
                 <input type="submit" value="Enviar" />
             </form>
