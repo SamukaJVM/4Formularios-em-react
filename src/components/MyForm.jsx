@@ -10,6 +10,9 @@ const MyForm = () => {
         setName(e.target.value);
     };
 
+    console.log(name);
+    console.log(email);
+
     return (
         <>
             {/* 1 - criacao form */}
@@ -21,7 +24,7 @@ const MyForm = () => {
                 {/* 2 - label envovendo o input */}
                 <label>
                     <span>E-mail</span>
-                    <input type="email" name="email" placeholder="Digite o seu email" />
+                    <input type="email" name="email" placeholder="Digite o seu email" onChange={(e) => setEmail(e.target.value)} />  {/* 3 - Alteração de state inline */}
                 </label>
                 <input type="submit" value="Enviar" />
             </form>
