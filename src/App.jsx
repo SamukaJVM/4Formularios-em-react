@@ -1,4 +1,5 @@
 import './App.css'
+import MyForm from './components/MyForm'
 
 function App() {
 
@@ -6,6 +7,8 @@ function App() {
     <>
       <div className="App">
         <h1>Formulários em React</h1>
+        <h2>Forms</h2>
+        <MyForm />
       </div>
     </>
   )
