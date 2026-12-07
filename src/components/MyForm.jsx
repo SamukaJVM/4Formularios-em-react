@@ -1,13 +1,22 @@
+import { useState } from "react";
 import "./MyForm.css";
 
 const MyForm = () => {
+    /* 3 - gerencimento de valores */
+    const [name, setName] = useState();
+    const [email, setEmail] = useState();
+
+    const handleName = (e) => {
+        setName(e.target.value);
+    };
+
     return (
         <>
             {/* 1 - criacao form */}
             <form>
                 <div>
                     <label htmlFor="name">Nome</label>
-                    <input type="text" name="name" placeholder="Digite o seu nome" />
+                    <input type="text" name="name" placeholder="Digite o seu nome" onChange={handleName} />
                 </div>
                 {/* 2 - label envovendo o input */}
                 <label>
